@@ -66,3 +66,10 @@ desktop.ini
 __pycache__/
 *.pyc
 *.pyo
+
+# Sumber tema (LESS/grunt) yang tidak dipakai saat aplikasi berjalan
+/build/
+
+# Berkas aplikasi Android & sumber desain
+*.apk
+*.psd
